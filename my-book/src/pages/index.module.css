@@ -1,0 +1,108 @@
+/* Hero Section */
+.heroSection {
+  padding: 6rem 2rem;
+  background: linear-gradient(135deg, #0a0c1f 0%, #1a1b2f 100%); /* dark, futuristic gradient */
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+/* Hero Container */
+.heroContainer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Left Column */
+.heroText {
+  flex: 1;
+}
+
+.title {
+  font-size: 3.4rem;
+  font-weight: 800;
+  line-height: 1.12;
+  color: #00ffff; /* neon cyan */
+  text-shadow: 0 0 6px #00ffff, 0 0 12px #00bfa5;
+  letter-spacing: -0.6px;
+}
+
+.tagline {
+  font-size: 1.25rem;
+  margin: 1.4rem 0 2.8rem;
+  color: #66fafa; /* softer neon */
+  opacity: 0.9;
+  max-width: 520px;
+  text-shadow: 0 0 4px rgba(0,255,255,0.3);
+}
+
+/* Buttons */
+.buttons {
+  display: flex;
+  gap: 1rem;
+}
+
+.button.button--secondary {
+  color: #00ffff;
+  border: 2px solid #00ffff;
+  background: rgba(0, 255, 255, 0.05);
+  backdrop-filter: blur(6px);
+  border-radius: 12px;
+  padding: 0.75rem 1.5rem;
+  font-weight: 600;
+  transition: all 0.25s ease, box-shadow 0.25s ease;
+  text-shadow: 0 0 2px #00ffff;
+}
+
+.button.button--secondary:hover {
+  color: #0a0c1f;
+  background: #00ffff;
+  transform: translateY(-3px);
+  box-shadow: 0 0 14px #00ffff, 0 0 28px #00bfa5;
+}
+
+/* Right Column (Lottie) */
+.heroImageWrapper {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.heroLottie {
+  width: 100%;
+  max-width: 500px;
+  filter: drop-shadow(0 0 14px rgba(0,255,255,0.25));
+  transform: translateY(0);
+  transition: transform 0.25s ease, filter 0.25s ease;
+}
+
+.heroLottie:hover {
+  transform: translateY(-4px);
+  filter: drop-shadow(0 0 24px rgba(0,255,255,0.4));
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .heroContainer {
+    flex-direction: column-reverse;
+    text-align: center;
+    gap: 2.5rem;
+  }
+
+  .title {
+    font-size: 2.6rem;
+  }
+
+  .tagline {
+    font-size: 1.1rem;
+    margin: 1rem auto 2rem;
+  }
+
+  .heroLottie {
+    max-width: 340px;
+  }
+}
